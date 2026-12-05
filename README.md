@@ -2,6 +2,8 @@
 
 A small **third-person shooter** made in **Unity 6 (URP) with C#**. You play a lone soldier in a walled compound and have to survive **5 waves** of enemy bots. The camera sits over the shoulder, like in BGMI or PUBG.
 
+### ▶ [Play it in your browser on itch.io](https://ranjitku73.itch.io/lone-wolf)
+
 ![Start screen](Docs/menu.png)
 
 ![Firefight](Docs/gameplay.png)
